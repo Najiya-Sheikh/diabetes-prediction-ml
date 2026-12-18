@@ -116,5 +116,5 @@ This project is developed for educational and machine learning experimentation p
 
 **Najiya Sheikh**
 
-GitHub: https://github.com/YOUR-USERNAME
+GitHub: https://github.com/Najiya-Sheikh
 
