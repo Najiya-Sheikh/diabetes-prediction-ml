@@ -1,5 +1,3 @@
-# diabetes-prediction-ml
-A Machine Learning project that predicts diabetes using Logistic Regression, featuring data preprocessing, feature engineering, hyperparameter tuning, and model evaluation.
 # Diabetes Prediction Using Logistic Regression
 
 A Machine Learning project that predicts the likelihood of diabetes based on patient information, symptoms, and health-related attributes using Logistic Regression.
